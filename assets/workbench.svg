@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract engineering workbench</title>
+  <desc id="desc">A clean abstract background with drafting lines, interface panels, and workshop-inspired shapes.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f3ea"/>
+      <stop offset="0.52" stop-color="#eee7da"/>
+      <stop offset="1" stop-color="#dce5df"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#e0e9e2" stop-opacity="0.72"/>
+    </linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0v54" fill="none" stroke="#20201d" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1800" height="1100" fill="url(#paper)"/>
+  <rect width="1800" height="1100" fill="url(#grid)"/>
+  <path d="M1090 0h710v1100H874c94-122 148-245 163-370 22-187-43-332 16-506 26-78 21-138 37-224Z" fill="#d9e1da" opacity="0.82"/>
+  <path d="M0 730c172-71 335-84 489-38 197 59 350 34 460-74 102-101 229-139 382-114 131 21 287 5 469-48v644H0Z" fill="#f1ecdf" opacity="0.76"/>
+  <g opacity="0.92">
+    <rect x="1018" y="174" width="406" height="282" rx="16" fill="url(#panel)" stroke="#20201d" stroke-opacity="0.12"/>
+    <rect x="1054" y="216" width="112" height="18" rx="9" fill="#4b7c5a"/>
+    <rect x="1054" y="266" width="318" height="10" rx="5" fill="#20201d" opacity="0.18"/>
+    <rect x="1054" y="296" width="236" height="10" rx="5" fill="#20201d" opacity="0.12"/>
+    <rect x="1054" y="348" width="84" height="56" rx="8" fill="#476f95" opacity="0.78"/>
+    <rect x="1160" y="326" width="84" height="78" rx="8" fill="#a36f2a" opacity="0.74"/>
+    <rect x="1266" y="286" width="84" height="118" rx="8" fill="#a85d4b" opacity="0.72"/>
+  </g>
+  <g fill="none" stroke="#20201d" stroke-linecap="round" opacity="0.24">
+    <path d="M1071 614h466"/>
+    <path d="M1071 654h382"/>
+    <path d="M1071 694h425"/>
+    <path d="M1071 734h286"/>
+  </g>
+  <g opacity="0.88">
+    <rect x="1252" y="642" width="254" height="188" rx="16" fill="#fffdf8" stroke="#20201d" stroke-opacity="0.12"/>
+    <circle cx="1306" cy="700" r="28" fill="#357a77" opacity="0.85"/>
+    <path d="M1365 704h94M1365 742h70M1305 758v34M1288 775h34" stroke="#20201d" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.62">
+    <path d="M900 167 770 297l130 130 130-130Z" fill="#fffdf8" stroke="#20201d" stroke-opacity="0.12"/>
+    <path d="M900 217 820 297l80 80 80-80Z" fill="none" stroke="#4b7c5a" stroke-width="12"/>
+  </g>
+  <g fill="none" stroke="#20201d" stroke-opacity="0.16" stroke-width="2">
+    <path d="M150 198h414v254H150Z"/>
+    <path d="M150 252h414"/>
+    <path d="M230 198v254"/>
+    <path d="M310 198v254"/>
+    <path d="M390 198v254"/>
+    <path d="M470 198v254"/>
+    <path d="M150 306h414"/>
+    <path d="M150 360h414"/>
+    <path d="M150 414h414"/>
+  </g>
+  <g opacity="0.48">
+    <path d="M639 701c-38-24-78-24-119 0-40 24-80 24-119 0-38-24-78-24-119 0-40 24-80 24-119 0" fill="none" stroke="#476f95" stroke-width="14" stroke-linecap="round"/>
+    <path d="M680 771c-45-24-91-24-136 0-45 24-90 24-135 0-45-24-90-24-135 0-45 24-90 24-136 0" fill="none" stroke="#4b7c5a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Backloggd">
+  <rect x="6" y="6" width="36" height="36" rx="8" fill="#0f1f39"/>
+  <path d="M15 14h18v20l-9-4-9 4z" fill="#f6fbff"/>
+  <path d="M18 20h12M18 24h8" stroke="#7cf6ff" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

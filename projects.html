@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nathan Cox | Projects</title>
+    <meta
+      name="description"
+      content="A filterable archive of Nathan Cox's work experience, software projects, and research-heavy builds."
+    />
+    <meta property="og:title" content="Nathan Cox | Projects" />
+    <meta
+      property="og:description"
+      content="Filter Nathan Cox's projects by software, automation, research, industrial engineering, and more."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#091426" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./projects.js"></script>
+  </head>
+  <body class="projects-view">
+    <main class="page-shell projects-shell">
+      <header class="projects-topbar">
+        <a href="./index.html">Home</a>
+        <span>Projects</span>
+      </header>
+
+      <section class="projects-hero">
+        <p class="eyebrow">Projects & portfolio</p>
+        <h1>Projects.</h1>
+        <p class="headline">
+          A filterable archive of work, software, and engineering projects. Use the chips to narrow
+          by work experience, software, automation, research, industrial engineering, and more.
+        </p>
+      </section>
+
+      <section class="filter-panel" aria-label="Project filters">
+        <div class="filter-panel__row">
+          <span class="filter-label">Filter</span>
+          <div id="filter-chips" class="filter-panel__row" role="toolbar" aria-label="Primary project filters"></div>
+        </div>
+        <div class="projects-status">
+          <div><strong id="project-count">0</strong> projects shown</div>
+          <div id="active-filter">All projects</div>
+        </div>
+      </section>
+
+      <section>
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
